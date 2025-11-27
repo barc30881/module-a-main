@@ -1,0 +1,45 @@
+{
+  "property_id": "MOD1000_001",
+  "title": "Modern 2-Bedroom Condo with Ocean View",
+  "description": "Stunning oceanfront condominium featuring floor-to-ceiling windows, modern kitchen with stainless steel appliances, hardwood floors, and access to resort-style amenities including pool, gym, and concierge service",
+  "category": "Real Estate",
+  "price": 725000.00,
+  "currency": "USD",
+  "location": {
+    "address": "456 Coastal Highway",
+    "city": "Miami",
+    "state": "Florida",
+    "country": "USA",
+    "postal_code": "33139",
+    "latitude": 25.7617,
+    "longitude": -80.1918
+  },
+  "images": [
+    "https://mod1000.example.com/property/001/img1.jpg",
+    "https://mod1000.example.com/property/001/img2.jpg",
+    "https://mod1000.example.com/property/001/img3.jpg"
+  ],
+  "contact": {
+    "email": "listings@coastalrealty.com",
+    "phone": "+1-305-555-0300",
+    "name": "Coastal Realty Group"
+  },
+  "status": "available",
+  "brand": "CoastalRealty",
+  "brand_id": "COASTAL001",
+  "property_details": {
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "square_feet": 1450,
+    "year_built": 2020,
+    "parking_spaces": 1,
+    "hoa_fee": 350
+  },
+  "amenities": [
+    "Ocean View",
+    "Pool",
+    "Fitness Center",
+    "Concierge",
+    "Parking"
+  ]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "product_id": "JSON001",
+    "title": "Wireless Gaming Mouse",
+    "description": "High-precision wireless gaming mouse with customizable RGB lighting and programmable buttons",
+    "category": "Electronics",
+    "status": "Available",
+    "price": 79.99,
+    "currency": "USD",
+    "brand": "GameGear",
+    "brand_id": "GAME001",
+    "images": [
+      "https://example.com/mouse1.jpg",
+      "https://example.com/mouse2.jpg"
+    ],
+    "contact_email": "sales@gamegear.com",
+    "contact_phone": "+1-555-0201",
+    "location": {
+      "city": "Austin",
+      "country": "USA"
+    },
+    "tags": ["gaming", "wireless", "rgb"],
+    "custom_fields": {
+      "dpi": "16000",
+      "battery_life": "60 hours",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "JSON002",
+    "title": "Mechanical Keyboard RGB",
+    "description": "Professional mechanical keyboard with Cherry MX switches and customizable RGB backlighting",
+    "category": "Electronics",
+    "status": "Available",
+    "price": 149.99,
+    "currency": "USD",
+    "brand": "KeyMaster",
+    "brand_id": "KEY001",
+    "images": [
+      "https://example.com/keyboard1.jpg"
+    ],
+    "contact_email": "info@keymaster.com",
+    "tags": ["mechanical", "keyboard", "rgb"]
+  }
+]

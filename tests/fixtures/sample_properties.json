@@ -1,0 +1,158 @@
+{
+  "properties": [
+    {
+      "User ID": "TAN-OW-3818",
+      "Property ID": "TZ3991-25-1",
+      "Property Name": "Mikocheni Apartments",
+      "Approval Status": "Published",
+      "Sale Type": "RENT",
+      "Furnished": true,
+      "Available From": "2025-09-26",
+      "Price": 2500,
+      "USD Price": "2,500.00 USD/Month",
+      "Required Deposit": 0,
+      "Price Negotiable": false,
+      "Reputed Profile": false,
+      "Property Type": "Apartments / Flat",
+      "Building Age": 2,
+      "Elevators": 1,
+      "Building Floor Number": 18,
+      "Bedrooms": 3,
+      "Bathrooms": 3,
+      "Energy Type": "Electricity",
+      "Water Heating": "Electric",
+      "Building Architecture": "Modern",
+      "Description": "Furnished 3 Bedrooms Apartment for Rent at Mikocheni Price $2,500 per month Standby generator, elevator, parking",
+      "Brochure": "Brochure",
+      "Proof of Ownership": "Deed",
+      "Owner Details": {
+        "Owner Name": "Victoria Frank",
+        "Phone Number": "786530082",
+        "Email Address": "Vretz123@gmail.com"
+      },
+      "Floor Plan Details": {
+        "Floor Plan": "",
+        "Facilities": [
+          "Parking"
+        ]
+      },
+      "Furniture Details": {
+        "Living Room": {
+          "TITLE": "LIVING ROOM",
+          "DESCRIPTION": "Beautifully designed living area with elegant finishes, cozy seating, and bright natural lighting that creates a warm and welcoming atmosphere for family and guests."
+        },
+        "Bedroom": {
+          "TITLE": "BEDROOMS",
+          "DESCRIPTION": "Comfortable and fully furnished bedrooms with spacious wardrobes, soft bedding, and a relaxing ambiance tailored for rest and privacy."
+        },
+        "Kitchen": {
+          "TITLE": "KITCHEN",
+          "DESCRIPTION": "Modern kitchen fitted with top-quality cabinets, generous storage, and essential appliances. Its sleek design and functional layout make cooking and dining both enjoyable and convenient."
+        },
+        "Dining Room": {
+          "TITLE": "DINNING ROOM",
+          "DESCRIPTION": "An inviting dining room set with a stylish table and chairs, ideal for family gatherings and entertaining guests in a comfortable, refined space."
+        },
+        "Balcony": {},
+        "Garden/Yard": {},
+        "Others": {},
+        "Storage": {}
+      },
+      "Location Details": {
+        "Address": "Mikocheni, Tanzania",
+        "Map Location": "Show in google map"
+      },
+      "Building Details": {
+        "Name": "Mikocheni",
+        "Image": "",
+        "Description": "",
+        "Map Location": "Show in google map"
+      },
+      "Gallery": {
+        "Balconies": [],
+        "Bedrooms": [],
+        "Bathrooms": [],
+        "Other Photos": [],
+        "Exterior Images": []
+      }
+    },
+    {
+      "User ID": "TAN-OW-4721",
+      "Property ID": "TZ4221-15-2",
+      "Property Name": "City Center Luxury Flat",
+      "Approval Status": "Published",
+      "Sale Type": "RENT",
+      "Furnished": true,
+      "Available From": "2025-08-15",
+      "Price": 1800,
+      "USD Price": "1,800.00 USD/Month",
+      "Required Deposit": 900,
+      "Price Negotiable": true,
+      "Reputed Profile": true,
+      "Property Type": "Apartments / Flat",
+      "Building Age": 5,
+      "Elevators": 2,
+      "Building Floor Number": 12,
+      "Bedrooms": 2,
+      "Bathrooms": 2,
+      "Energy Type": "Electricity",
+      "Water Heating": "Electric",
+      "Building Architecture": "Contemporary",
+      "Description": "Spacious 2-bedroom apartment in prime city center location with stunning views, modern amenities, and secure parking",
+      "Brochure": "Brochure",
+      "Proof of Ownership": "Deed",
+      "Owner Details": {
+        "Owner Name": "James Wilson",
+        "Phone Number": "755123456",
+        "Email Address": "jwilson@email.com"
+      },
+      "Floor Plan Details": {
+        "Floor Plan": "",
+        "Facilities": [
+          "Parking",
+          "Gym",
+          "Swimming Pool"
+        ]
+      },
+      "Furniture Details": {
+        "Living Room": {
+          "TITLE": "LIVING ROOM",
+          "DESCRIPTION": "Open concept living area with floor-to-ceiling windows offering panoramic city views and modern furniture."
+        },
+        "Bedroom": {
+          "TITLE": "BEDROOMS",
+          "DESCRIPTION": "Master bedroom with ensuite bathroom and walk-in closet, second bedroom perfect for guests or home office."
+        },
+        "Kitchen": {
+          "TITLE": "KITCHEN",
+          "DESCRIPTION": "Fully equipped modern kitchen with stainless steel appliances and breakfast bar."
+        },
+        "Balcony": {
+          "TITLE": "BALCONY",
+          "DESCRIPTION": "Private balcony with city views, perfect for morning coffee or evening relaxation."
+        },
+        "Dining Room": {},
+        "Garden/Yard": {},
+        "Others": {},
+        "Storage": {}
+      },
+      "Location Details": {
+        "Address": "City Centre, Dar es Salaam, Tanzania",
+        "Map Location": "Show in google map"
+      },
+      "Building Details": {
+        "Name": "City Center Tower",
+        "Image": "",
+        "Description": "Luxury residential tower in prime location",
+        "Map Location": "Show in google map"
+      },
+      "Gallery": {
+        "Balconies": [],
+        "Bedrooms": [],
+        "Bathrooms": [],
+        "Other Photos": [],
+        "Exterior Images": []
+      }
+    }
+  ]
+}
